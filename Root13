@@ -1,0 +1,9 @@
+P<--------{Root(Taxonomy)}
+A<------{}
+while Not Empty(p)
+do for every node z in P
+if subsumes(Desc(z),d)
+then if there exists of z such that subsumes(Desc(z),d)
+Then Add all z to p
+Else Add z to z13
+Return P
